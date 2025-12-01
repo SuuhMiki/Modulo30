@@ -1,0 +1,8 @@
+tests\AllTests.class
+tests\VendaDAOTest.class
+tests\ProdutoDAOTest.class
+dao\mock\ClienteDaoMock.class
+tests\ClienteServiceTest.class
+dao\mock\ProdutoDaoMock.class
+tests\ClienteDAOTest.class
+tests\ProdutoServiceTest.class
